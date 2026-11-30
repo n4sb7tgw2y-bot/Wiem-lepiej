@@ -1,1 +1,1 @@
-{"name": "QUIZ", "short_name": "QUIZ", "start_url": "./index.html", "display": "standalone", "background_color": "#f5f4f8", "theme_color": "#191a43", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "Wiem lepiej", "short_name": "Wiem lepiej", "start_url": "./index.html", "display": "standalone", "background_color": "#f5f4f8", "theme_color": "#191a43", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
